@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acompanhamento de Correções</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Acompanhamento de Correções</h1>
+            <p class="subtitle">Acompanhamento das 11 matérias - 7 atividades cada</p>
+        </header>
+
+        <div class="controls">
+            <button id="resetBtn" class="btn btn-danger">🔄 Limpar Tudo</button>
+            <button id="exportBtn" class="btn btn-success">📊 Exportar</button>
+            <div class="progress-info">
+                <span id="progressText">Progresso: 0/77</span>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="subjects-grid" id="subjectsGrid">
+            <!-- Será preenchido pelo JavaScript -->
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
